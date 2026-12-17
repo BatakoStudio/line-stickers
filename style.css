@@ -21,7 +21,9 @@ h1{font-size:clamp(1.7rem,12cqi,4.6rem);margin-top:1rem}
 .summary{color:var(--muted);max-width:32em;font-size:clamp(.96rem,1.4vw,1.12rem);margin:1.2rem 0 1.6rem;text-wrap:pretty}
 .button{display:inline-flex;justify-content:space-between;align-items:center;gap:1.18rem;background:var(--ink);color:white;border:1px solid var(--ink);border-radius:10px;font-size:.88rem;font-weight:770;text-decoration:none;padding:.7rem 1rem;min-height:44px;box-shadow:3px 3px 0 var(--violet)}
 .button:hover{background:var(--strong)}
-.shop{margin:.35rem}
+.shop{background:#06c755;border-color:#075629;color:#082c17;box-shadow:3px 3px 0 #cbeed9}
+.shop:hover{background:#00af49}
+.gallery-shop{display:flex;justify-content:center;margin-top:28px}
 .hero-art{margin:0;background-color:var(--violet);background-image:radial-gradient(#9eadd9 1px,transparent 1px);background-size:17px 17px;border:1px solid #98aad9;border-radius:23px;padding:14px 20px 10px;box-shadow:7px 8px 0 #e3eaff;overflow:hidden}
 .sheet-label{display:flex;align-items:center;justify-content:flex-end;gap:.5rem;margin:0 0 -3px;font-size:.73rem;font-weight:800;color:var(--ink)}
 .sheet-label span:last-child{font-variant-numeric:tabular-nums;background:var(--blue);padding:.16rem .45rem;border-radius:4px}
