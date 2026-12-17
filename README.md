@@ -1,8 +1,17 @@
-# 今日も、猫からひとこと
+# バタ工房のLINEスタンプ
 
-Batako StudioのLINEスタンプ40枚を紹介する日本語の１ページサイトです。
+## 今日も、猫からひとこと
 
-ブラウザで `index.html` を開くと確認できます。ビルドや依存ライブラリは不要です。
-販売開始後に `site.js` の `storeUrl` にLINE STOREの商品URLを入れると、購入ページへのボタンが表示されます。
+<img src="assets/cats.webp" alt="ダヤン、バニラ、メイプル、アル、スグリの５匹" width="360">
 
-`assets/stickers/` の画像はウェブ掲載用の軽量プレビューです。LINE Creators Marketの申請用画像とは別です。
+朝の「おはよう」から、仕事終わりの「お疲れさまです」まで。
+
+ダヤン、バニラ、メイプル、アル、スグリ。うちの猫５匹をモデルに、気軽なあいさつにも仕事のやりとりにも使える40枚を作りました。
+
+<img src="assets/stickers/09.webp" alt="ダヤンのおはよう" width="104"> <img src="assets/stickers/04.webp" alt="５匹のわーい！" width="104"> <img src="assets/stickers/30.webp" alt="アルのお疲れさまです" width="104">
+
+---
+
+掲載画像はウェブ用のプレビューです。
+
+© 2026 Batako Studio
